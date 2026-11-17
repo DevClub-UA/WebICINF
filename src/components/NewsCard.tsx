@@ -5,7 +5,7 @@ export function MainCard() {
         <article className={styles.mainCard}>
             <section>
                 <p>Noticias</p>
-                <h3>Exitoso IV Congreso Ingenieria Aplicada</h3>
+                <h3>Exitoso IV Congreso Ingeniería Aplicada</h3>
                 <p>Universidad Autónoma de Chile reúne con éxito a la academia y la industria en el IV Congreso de Ingeniería Aplicada</p>
             </section>
         </article>

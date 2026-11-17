@@ -1,0 +1,33 @@
+.facultyCardWrapper {
+    display: flex;
+    flex-direction: row;
+    gap: 2rem;
+}
+
+.facultyCard {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    width: 250px;
+}
+
+.facultyImage {
+    height: 350px;
+    width: 250px;
+}
+
+.facultyImage > img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 24px;
+}
+
+.facultyCardName {
+    font-weight: 700;
+}
+
+.facultyCardGrade {
+    font-weight: 500;
+}

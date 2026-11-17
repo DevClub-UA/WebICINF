@@ -1,0 +1,455 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <style>
+      
+          @keyframes flowLane1 {
+            0% { transform: translate3d(0px, -1080px, 0px); }
+            100% { transform: translate3d(0px, 0px, 0px); }
+          }
+          @keyframes flowLane2 {
+            0% { transform: translate3d(0px, -1080px, 0px); }
+            100% { transform: translate3d(0px, 0px, 0px); }
+          }
+          @keyframes flowLane3 {
+            0% { transform: translate3d(0px, -1080px, 0px); }
+            100% { transform: translate3d(0px, 0px, 0px); }
+          }
+          .lane-1 { animation: flowLane1 26s linear infinite; }
+          .lane-2 { animation: flowLane2 33s linear infinite; }
+          .lane-3 { animation: flowLane3 22s linear infinite; }
+        
+      
+        @keyframes gearSpin {
+          0% { transform: rotate(0deg); }
+          100% { transform: rotate(360deg); }
+        }
+        @keyframes gentleTilt {
+          0%, 100% { transform: rotate(-4deg); }
+          50% { transform: rotate(4deg); }
+        }
+        .spin-slow {
+          animation: gearSpin 23s linear infinite;
+        }
+        .tilt-soft {
+          animation: gentleTilt 6s ease-in-out infinite;
+        }
+      
+    </style>
+    
+        <pattern id="cutting-mat-grid" width="160" height="160" patternUnits="userSpaceOnUse" patternTransform="rotate(-28)">
+          <!-- Fondo base de cada celda -->
+          <rect width="160" height="160" fill="#0b1120"/>
+          
+          <!-- Subdivisiones milimétricas del tapete de corte -->
+          <path d="M 40 0 L 40 160 M 80 0 L 80 160 M 120 0 L 120 160
+                   M 0 40 L 160 40 M 0 80 L 160 80 M 0 120 L 160 120"
+                stroke="#131c31" stroke-width="1" />
+          <!-- Línea diagonal de guía técnica muy sutil -->
+          <line x1="0" y1="0" x2="160" y2="160" stroke="#131c31" stroke-width="0.8" stroke-dasharray="4 6" />
+          <!-- Cruces de precisión en intersecciones internas -->
+          <path d="M 76 80 L 84 80 M 80 76 L 80 84"
+                stroke="#38bdf8" stroke-width="1.3" stroke-linecap="round"/>
+        
+          
+          <!-- Trazos sutiles de placa electrónica sobre el tapete -->
+          <path d="M 0 40 L 26 40 L 40 54 L 40 80" 
+                fill="none" stroke="#0284c7" stroke-width="1.2" opacity="0.65"/>
+          <circle cx="40" cy="80" r="2.2" fill="#0b1120" stroke="#0284c7" stroke-width="1.2" opacity="0.75"/>
+          <path d="M 160 120 L 132 120 L 120 108" 
+                fill="none" stroke="#0284c7" stroke-width="1.2" opacity="0.65"/>
+          <circle cx="120" cy="108" r="2" fill="#0284c7" opacity="0.6"/>
+        
+          <!-- Líneas principales de la cuadrícula (como la imagen de referencia) -->
+          <path d="M 160 0 L 0 0 0 160" fill="none" stroke="#1e293b" stroke-width="1.4"/>
+          <!-- Cruz de corte en el vértice principal -->
+          <path d="M -5 0 L 5 0 M 0 -5 L 0 5" stroke="#38bdf8" stroke-width="1.5"/>
+          
+          <!-- Marcas de regla y coordenadas técnicas en las esquinas de la celda -->
+          <text x="6" y="13" font-family="monospace" font-size="8" fill="#475569" opacity="0.75">CAD//01</text>
+          <text x="85" y="76" font-family="monospace" font-size="7" fill="#475569" opacity="0.65">45°</text>
+          <!-- Marcas de graduación sobre el eje superior e izquierdo -->
+          <path d="M 20 0 L 20 3.5 M 60 0 L 60 3.5 M 100 0 L 100 3.5 M 140 0 L 140 3.5
+                   M 0 20 L 3.5 20 M 0 60 L 3.5 60 M 0 100 L 3.5 100 M 0 140 L 3.5 140"
+                stroke="#38bdf8" stroke-width="1"/>
+        
+        </pattern>
+      
+    
+      <!-- 1. Símbolo de Código </> con marco de tarjeta técnica -->
+      <g id="icon-code">
+        <rect x="-28" y="-20" width="56" height="40" rx="8" fill="#0f172a" stroke="#1e293b" stroke-width="1.5"/>
+        <path d="M-10 -8 L-18 0 L-10 8" fill="none" stroke="#38bdf8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M10 -8 L18 0 L10 8" fill="none" stroke="#38bdf8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <line x1="4" y1="-10" x2="-4" y2="10" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/>
+      </g>
+
+      <!-- 2. Cabeza de Robot Amigable / Sensor Lidar -->
+      <g id="icon-robot">
+        <line x1="0" y1="-26" x2="0" y2="-16" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/>
+        <circle cx="0" cy="-28" r="3.5" fill="#38bdf8"/>
+        <rect x="-22" y="-16" width="44" height="34" rx="9" fill="#0f172a" stroke="#94a3b8" stroke-width="2"/>
+        <!-- Orejas/Sensores laterales -->
+        <rect x="-27" y="-6" width="5" height="14" rx="2" fill="none" stroke="#94a3b8" stroke-width="1.8"/>
+        <rect x="22" y="-6" width="5" height="14" rx="2" fill="none" stroke="#94a3b8" stroke-width="1.8"/>
+        <!-- Ojos LED -->
+        <circle cx="-9" cy="-3" r="4" fill="none" stroke="#38bdf8" stroke-width="2"/>
+        <circle cx="-9" cy="-3" r="1.2" fill="#38bdf8"/>
+        <circle cx="9" cy="-3" r="4" fill="none" stroke="#38bdf8" stroke-width="2"/>
+        <circle cx="9" cy="-3" r="1.2" fill="#38bdf8"/>
+        <!-- Boca / Osciloscopio -->
+        <path d="M-11 9 L-6 9 L-3 6 L0 12 L3 6 L6 9 L11 9" fill="none" stroke="#818cf8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+
+      <!-- 3. Engranaje Mecatrónico de Precisión -->
+      <g id="icon-gear">
+        <circle cx="0" cy="0" r="15" fill="#0f172a" stroke="#94a3b8" stroke-width="2"/>
+        <circle cx="0" cy="0" r="6" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="4 2"/>
+        <!-- 8 Dientes del engranaje -->
+        <g stroke="#94a3b8" stroke-width="4.5" stroke-linecap="round">
+          <line x1="0" y1="-21" x2="0" y2="-16"/>
+          <line x1="0" y1="16" x2="0" y2="21"/>
+          <line x1="-21" y1="0" x2="-16" y2="0"/>
+          <line x1="16" y1="0" x2="21" y2="0"/>
+          <line x1="-14.8" y1="-14.8" x2="-11.3" y2="-11.3"/>
+          <line x1="11.3" y1="11.3" x2="14.8" y2="14.8"/>
+          <line x1="14.8" y1="-14.8" x2="11.3" y2="-11.3"/>
+          <line x1="-11.3" y1="11.3" x2="-14.8" y2="14.8"/>
+        </g>
+      </g>
+
+      <!-- 4. Microcontrolador / Chip CPU con pines -->
+      <g id="icon-chip">
+        <!-- Pines superiores e inferiores -->
+        <g stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round">
+          <line x1="-12" y1="-24" x2="-12" y2="-17"/><line x1="-4" y1="-24" x2="-4" y2="-17"/><line x1="4" y1="-24" x2="4" y2="-17"/><line x1="12" y1="-24" x2="12" y2="-17"/>
+          <line x1="-12" y1="17" x2="-12" y2="24"/><line x1="-4" y1="17" x2="-4" y2="24"/><line x1="4" y1="17" x2="4" y2="24"/><line x1="12" y1="17" x2="12" y2="24"/>
+          <line x1="-24" y1="-12" x2="-17" y2="-12"/><line x1="-24" y1="-4" x2="-17" y2="-4"/><line x1="-24" y1="4" x2="-17" y2="4"/><line x1="-24" y1="12" x2="-17" y2="12"/>
+          <line x1="17" y1="-12" x2="24" y2="-12"/><line x1="17" y1="-4" x2="24" y2="-4"/><line x1="17" y1="4" x2="24" y2="4"/><line x1="17" y1="12" x2="24" y2="12"/>
+        </g>
+        <rect x="-17" y="-17" width="34" height="34" rx="5" fill="#0f172a" stroke="#94a3b8" stroke-width="2"/>
+        <rect x="-10" y="-10" width="20" height="20" rx="2" fill="none" stroke="#38bdf8" stroke-width="1.5"/>
+        <circle cx="-6" cy="-6" r="1.8" fill="#38bdf8"/>
+      </g>
+
+      <!-- 5. Llaves de Función { } y Punto y Coma -->
+      <g id="icon-braces">
+        <rect x="-26" y="-19" width="52" height="38" rx="8" fill="#0f172a" stroke="#1e293b" stroke-width="1.5"/>
+        <path d="M-8 -11 C-13 -11 -13 -8 -13 -4 C-13 -1 -15 0 -17 0 C-15 0 -13 1 -13 4 C-13 8 -13 11 -8 11" fill="none" stroke="#818cf8" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M8 -11 C13 -11 13 -8 13 -4 C13 -1 15 0 17 0 C15 0 13 1 13 4 C13 8 13 11 8 11" fill="none" stroke="#818cf8" stroke-width="2.2" stroke-linecap="round"/>
+        <circle cx="0" cy="-3" r="1.8" fill="#38bdf8"/>
+        <path d="M0 3 C0 6 -1.5 8 -3 9" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"/>
+      </g>
+
+      <!-- 6. Consola / Terminal >_ -->
+      <g id="icon-terminal">
+        <rect x="-26" y="-20" width="52" height="40" rx="7" fill="#0f172a" stroke="#94a3b8" stroke-width="1.8"/>
+        <line x1="-26" y1="-10" x2="26" y2="-10" stroke="#1e293b" stroke-width="1.5"/>
+        <circle cx="-18" cy="-15" r="1.5" fill="#38bdf8"/>
+        <circle cx="-12" cy="-15" r="1.5" fill="#94a3b8"/>
+        <circle cx="-6" cy="-15" r="1.5" fill="#94a3b8"/>
+        <path d="M-14 0 L-6 5 L-14 10" fill="none" stroke="#38bdf8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <line x1="-1" y1="10" x2="11" y2="10" stroke="#818cf8" stroke-width="2.2" stroke-linecap="round"/>
+      </g>
+
+      <!-- 7. Brazo Robótico / Servo Articulado -->
+      <g id="icon-arm">
+        <!-- Base -->
+        <path d="M-16 20 L16 20 L11 13 L-11 13 Z" fill="#0f172a" stroke="#94a3b8" stroke-width="1.8" stroke-linejoin="round"/>
+        <!-- Eslabón 1 -->
+        <line x1="-3" y1="13" x2="-12" y2="-4" stroke="#94a3b8" stroke-width="3.5" stroke-linecap="round"/>
+        <circle cx="-3" cy="13" r="4" fill="#0f172a" stroke="#38bdf8" stroke-width="2"/>
+        <!-- Eslabón 2 -->
+        <line x1="-12" y1="-4" x2="8" y2="-14" stroke="#94a3b8" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="-12" cy="-4" r="4.5" fill="#0f172a" stroke="#38bdf8" stroke-width="2"/>
+        <!-- Pinza / Gripper -->
+        <circle cx="8" cy="-14" r="3" fill="#0f172a" stroke="#818cf8" stroke-width="1.8"/>
+        <path d="M11 -14 L19 -20 L22 -16" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M11 -14 L21 -10 L22 -14" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+
+      <!-- 8. Nodo de Pista PCB + Señal Binaria 01 -->
+      <g id="icon-pcb-node">
+        <path d="M-22 12 L-8 12 L4 0 L20 0" fill="none" stroke="#818cf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-18 -10 L-4 -10 L6 0" fill="none" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="-22" cy="12" r="3.5" fill="#0f172a" stroke="#818cf8" stroke-width="2"/>
+        <circle cx="-18" cy="-10" r="3.5" fill="#0f172a" stroke="#94a3b8" stroke-width="2"/>
+        <circle cx="20" cy="0" r="4" fill="#0f172a" stroke="#38bdf8" stroke-width="2"/>
+        <text x="-6" y="-15" font-family="monospace" font-size="10" font-weight="bold" fill="#38bdf8">101</text>
+      </g>
+
+      <!-- 9. Sensor Ultrasónico / Onda PWM -->
+      <g id="icon-sensor">
+        <rect x="-24" y="-14" width="48" height="28" rx="14" fill="#0f172a" stroke="#94a3b8" stroke-width="1.8"/>
+        <circle cx="-10" cy="0" r="8" fill="none" stroke="#38bdf8" stroke-width="1.8"/>
+        <circle cx="-10" cy="0" r="3" fill="#94a3b8"/>
+        <circle cx="10" cy="0" r="8" fill="none" stroke="#38bdf8" stroke-width="1.8"/>
+        <circle cx="10" cy="0" r="3" fill="#94a3b8"/>
+        <path d="M-12 -20 Q0 -26 12 -20" fill="none" stroke="#818cf8" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="2 3"/>
+      </g>
+      
+    <!-- Viñeta suave en los bordes para dar profundidad de mesa de trabajo -->
+    <radialGradient id="mat-vignette" cx="50%" cy="50%" r="70%">
+      <stop offset="60%" stop-color="#0b1120" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#0b1120" stop-opacity="0.45"/>
+    </radialGradient>
+  </defs>
+
+  <!-- 1. Superficie del Tapete de Corte de Electrónica -->
+  <rect width="1920" height="1080" fill="#0b1120"/>
+  <rect width="1920" height="1080" fill="url(#cutting-mat-grid)"/>
+
+  <!-- 2. Iconos Flotantes de Programación, Electrónica y Robótica -->
+
+  <!-- Capa de Paralaje 1 -->
+  <g class="lane-1" opacity="0.4">
+      <g transform="translate(130, 110) scale(0.95) rotate(-12)">
+        <g class="tilt-soft">
+          <use href="#icon-code" />
+        </g>
+      </g>
+      <g transform="translate(130, 1190) scale(0.95) rotate(-12)">
+        <g class="tilt-soft">
+          <use href="#icon-code" />
+        </g>
+      </g>
+      <g transform="translate(115, 720) scale(1) rotate(-8)">
+        <g class="tilt-soft">
+          <use href="#icon-robot" />
+        </g>
+      </g>
+      <g transform="translate(115, 1800) scale(1) rotate(-8)">
+        <g class="tilt-soft">
+          <use href="#icon-robot" />
+        </g>
+      </g>
+      <g transform="translate(450, 860) scale(1) rotate(-6)">
+        <g class="tilt-soft">
+          <use href="#icon-arm" />
+        </g>
+      </g>
+      <g transform="translate(450, 1940) scale(1) rotate(-6)">
+        <g class="tilt-soft">
+          <use href="#icon-arm" />
+        </g>
+      </g>
+      <g transform="translate(620, 450) scale(0.85) rotate(-18)">
+        <g class="tilt-soft">
+          <use href="#icon-sensor" />
+        </g>
+      </g>
+      <g transform="translate(620, 1530) scale(0.85) rotate(-18)">
+        <g class="tilt-soft">
+          <use href="#icon-sensor" />
+        </g>
+      </g>
+      <g transform="translate(940, 260) scale(1.05) rotate(12)">
+        <g class="tilt-soft">
+          <use href="#icon-robot" />
+        </g>
+      </g>
+      <g transform="translate(940, 1340) scale(1.05) rotate(12)">
+        <g class="tilt-soft">
+          <use href="#icon-robot" />
+        </g>
+      </g>
+      <g transform="translate(1260, 810) scale(0.95) rotate(9)">
+        <g class="tilt-soft">
+          <use href="#icon-braces" />
+        </g>
+      </g>
+      <g transform="translate(1260, 1890) scale(0.95) rotate(9)">
+        <g class="tilt-soft">
+          <use href="#icon-braces" />
+        </g>
+      </g>
+      <g transform="translate(1430, 580) scale(0.88) rotate(14)">
+        <g class="tilt-soft">
+          <use href="#icon-sensor" />
+        </g>
+      </g>
+      <g transform="translate(1430, 1660) scale(0.88) rotate(14)">
+        <g class="tilt-soft">
+          <use href="#icon-sensor" />
+        </g>
+      </g>
+      <g transform="translate(1750, 120) scale(0.94) rotate(-20)">
+        <g class="tilt-soft">
+          <use href="#icon-code" />
+        </g>
+      </g>
+      <g transform="translate(1750, 1200) scale(0.94) rotate(-20)">
+        <g class="tilt-soft">
+          <use href="#icon-code" />
+        </g>
+      </g>
+      <g transform="translate(1690, 1000) scale(0.9) rotate(6)">
+        <g class="tilt-soft">
+          <use href="#icon-arm" />
+        </g>
+      </g>
+      <g transform="translate(1690, 2080) scale(0.9) rotate(6)">
+        <g class="tilt-soft">
+          <use href="#icon-arm" />
+        </g>
+      </g>
+  </g>
+  <!-- Capa de Paralaje 2 -->
+  <g class="lane-2" opacity="0.33">
+      <g transform="translate(190, 410) scale(0.85) rotate(15)">
+        <g class="spin-slow">
+          <use href="#icon-gear" />
+        </g>
+      </g>
+      <g transform="translate(190, 1490) scale(0.85) rotate(15)">
+        <g class="spin-slow">
+          <use href="#icon-gear" />
+        </g>
+      </g>
+      <g transform="translate(410, 220) scale(0.95) rotate(-28)">
+        <g class="tilt-soft">
+          <use href="#icon-chip" />
+        </g>
+      </g>
+      <g transform="translate(410, 1300) scale(0.95) rotate(-28)">
+        <g class="tilt-soft">
+          <use href="#icon-chip" />
+        </g>
+      </g>
+      <g transform="translate(710, 770) scale(0.9) rotate(-22)">
+        <g class="tilt-soft">
+          <use href="#icon-code" />
+        </g>
+      </g>
+      <g transform="translate(710, 1850) scale(0.9) rotate(-22)">
+        <g class="tilt-soft">
+          <use href="#icon-code" />
+        </g>
+      </g>
+      <g transform="translate(890, 610) scale(0.92) rotate(-28)">
+        <g class="tilt-soft">
+          <use href="#icon-pcb-node" />
+        </g>
+      </g>
+      <g transform="translate(890, 1690) scale(0.92) rotate(-28)">
+        <g class="tilt-soft">
+          <use href="#icon-pcb-node" />
+        </g>
+      </g>
+      <g transform="translate(1210, 150) scale(0.95) rotate(-14)">
+        <g class="tilt-soft">
+          <use href="#icon-arm" />
+        </g>
+      </g>
+      <g transform="translate(1210, 1230) scale(0.95) rotate(-14)">
+        <g class="tilt-soft">
+          <use href="#icon-arm" />
+        </g>
+      </g>
+      <g transform="translate(1520, 920) scale(0.96) rotate(-16)">
+        <g class="tilt-soft">
+          <use href="#icon-robot" />
+        </g>
+      </g>
+      <g transform="translate(1520, 2000) scale(0.96) rotate(-16)">
+        <g class="tilt-soft">
+          <use href="#icon-robot" />
+        </g>
+      </g>
+      <g transform="translate(1710, 430) scale(0.9) rotate(12)">
+        <g class="tilt-soft">
+          <use href="#icon-chip" />
+        </g>
+      </g>
+      <g transform="translate(1710, 1510) scale(0.9) rotate(12)">
+        <g class="tilt-soft">
+          <use href="#icon-chip" />
+        </g>
+      </g>
+  </g>
+  <!-- Capa de Paralaje 3 -->
+  <g class="lane-3" opacity="0.27">
+      <g transform="translate(220, 980) scale(0.9) rotate(0)">
+        <g class="tilt-soft">
+          <use href="#icon-pcb-node" />
+        </g>
+      </g>
+      <g transform="translate(220, 2060) scale(0.9) rotate(0)">
+        <g class="tilt-soft">
+          <use href="#icon-pcb-node" />
+        </g>
+      </g>
+      <g transform="translate(360, 560) scale(0.88) rotate(10)">
+        <g class="tilt-soft">
+          <use href="#icon-braces" />
+        </g>
+      </g>
+      <g transform="translate(360, 1640) scale(0.88) rotate(10)">
+        <g class="tilt-soft">
+          <use href="#icon-braces" />
+        </g>
+      </g>
+      <g transform="translate(670, 130) scale(0.92) rotate(8)">
+        <g class="tilt-soft">
+          <use href="#icon-terminal" />
+        </g>
+      </g>
+      <g transform="translate(670, 1210) scale(0.92) rotate(8)">
+        <g class="tilt-soft">
+          <use href="#icon-terminal" />
+        </g>
+      </g>
+      <g transform="translate(590, 1010) scale(0.78) rotate(0)">
+        <g class="spin-slow">
+          <use href="#icon-gear" />
+        </g>
+      </g>
+      <g transform="translate(590, 2090) scale(0.78) rotate(0)">
+        <g class="spin-slow">
+          <use href="#icon-gear" />
+        </g>
+      </g>
+      <g transform="translate(980, 910) scale(0.88) rotate(16)">
+        <g class="tilt-soft">
+          <use href="#icon-chip" />
+        </g>
+      </g>
+      <g transform="translate(980, 1990) scale(0.88) rotate(16)">
+        <g class="tilt-soft">
+          <use href="#icon-chip" />
+        </g>
+      </g>
+      <g transform="translate(1170, 490) scale(0.9) rotate(-25)">
+        <g class="tilt-soft">
+          <use href="#icon-terminal" />
+        </g>
+      </g>
+      <g transform="translate(1170, 1570) scale(0.9) rotate(-25)">
+        <g class="tilt-soft">
+          <use href="#icon-terminal" />
+        </g>
+      </g>
+      <g transform="translate(1480, 240) scale(0.92) rotate(0)">
+        <g class="spin-slow">
+          <use href="#icon-gear" />
+        </g>
+      </g>
+      <g transform="translate(1480, 1320) scale(0.92) rotate(0)">
+        <g class="spin-slow">
+          <use href="#icon-gear" />
+        </g>
+      </g>
+      <g transform="translate(1790, 730) scale(0.86) rotate(-28)">
+        <g class="tilt-soft">
+          <use href="#icon-pcb-node" />
+        </g>
+      </g>
+      <g transform="translate(1790, 1810) scale(0.86) rotate(-28)">
+        <g class="tilt-soft">
+          <use href="#icon-pcb-node" />
+        </g>
+      </g>
+  </g>
+
+  <!-- 3. Acabado Suave en los Bordes -->
+  <rect width="1920" height="1080" fill="url(#mat-vignette)" pointer-events="none"/>
+</svg>

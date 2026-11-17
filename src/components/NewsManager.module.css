@@ -1,0 +1,19 @@
+.newsContent {
+
+}
+
+.mainContent {
+    display: flex;
+    flex-direction: row;
+    gap: 2rem;
+    margin: 2rem 0;
+    justify-content: space-between;
+}
+
+.activityContent {
+    display: flex;
+    flex-direction: row;
+    align-items: start;
+    justify-content: start;
+    gap: 1rem;
+}
